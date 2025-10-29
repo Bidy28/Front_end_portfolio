@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+.el-notification {
+  z-index: 9999 !important
+}
+[type='text']:focus, input:where(:not([type])):focus, [type='email']:focus, [type='url']:focus, [type='password']:focus, [type='number']:focus, [type='date']:focus, [type='datetime-local']:focus, [type='month']:focus, [type='search']:focus, [type='tel']:focus, [type='time']:focus, [type='week']:focus, [multiple]:focus, textarea:focus, select:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    --tw-ring-inset: var(--tw-empty,/*!*/ /*!*/);
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color:  rgba(255,255,255,0);
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    border-color: rgba(255,255,255,0);
+}
+
+[type="text"], input:where(:not([type])), [type="email"], [type="url"], [type="password"], [type="number"], [type="date"], [type="datetime-local"], [type="month"], [type="search"], [type="tel"], [type="time"], [type="week"], [multiple], textarea, select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fff;
+    border-color: #6b7280;
+    border-width: 1px;
+    border-radius: 0px;
+    padding-top: 0px;
+    padding-right: 0.75rem;
+    padding-bottom: 0px;
+    padding-left: 0.75rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    --tw-shadow: 0 0 #0000;
+  }
+
+  .v-input--density-default .v-field--variant-outlined, .v-input--density-default .v-field--single-line, .v-input--density-default .v-field--no-label {
+    --v-field-padding-bottom: 5px !important;
+
+  }
+  @media (max-width: 600px) {
+    .el-notification {
+      width: 100%;
+      left: 0 !important;
+      right: 0 !important;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+.v-field {
+
+	letter-spacing: 0.009375em;
+	--v-field-padding-start: 16px;
+	--v-field-padding-end: 16px;
+	--v-field-padding-top: 10px;
+	--v-field-padding-bottom: 6px;
+	--v-field-input-padding-top: calc(var(--v-field-padding-top, 5px) + var(--v-input-padding-top, 0));
+	--v-field-input-padding-bottom: var(--v-field-padding-bottom, 5px);
+}
+.v-input--density-default {
+    --v-input-control-height: 56px;
+    --v-input-padding-top: 6px !important;
+  }
+
